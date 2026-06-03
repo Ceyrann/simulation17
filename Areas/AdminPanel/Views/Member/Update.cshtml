@@ -1,0 +1,44 @@
+﻿@using Simulation17.Areas.AdminPanel.ViewModel
+@model Member
+<div class="row">
+    <div class="col-md-6 grid-margin stretch-card">
+        <div class="card">
+            <div class="card-body">
+                <h4 class="card-title">Update Member</h4>
+                <p class="card-description">
+                    Basic form layout
+                </p>
+                <form class="forms-sample" method="post">
+                    <div class="form-group">
+                        <label asp-for="imageURL">Image</label>
+                        <input class="form-control" placeholder="ImageURL" asp-for="imageURL">
+                        <span style="color:red" asp-validation-for="imageURL"></span>
+                    </div>
+                    <div class="form-group">
+                        <label asp-for="FullName">FullName</label>
+                        <input class="form-control" placeholder="FullName" asp-for="FullName">
+                        <span style="color:red" asp-validation-for="FullName"></span>
+                    </div>
+                    <div class="form-group">
+                        <label asp-for="Profession">Profession</label>
+                        <input class="form-control" placeholder="Profession" asp-for="Profession">
+                        <span style="color:red" asp-validation-for="Profession"></span>
+                    </div>
+                    <div class="form-group">
+                        <label asp-for="Description">Description</label>
+                        <input class="form-control" placeholder="Description" asp-for="Description">
+                        <span style="color:red" asp-validation-for="Description"></span>
+                    </div>
+                    <div class="form-check form-check-flat form-check-primary">
+                        <label class="form-check-label">
+                            <input type="checkbox" class="form-check-input">
+                            Remember me
+                        </label>
+                    </div>
+                    <button type="submit" class="btn btn-primary me-2">Update</button>
+                    <button class="btn btn-light" asp-controller="Member" asp-action="Index">Cancel</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
